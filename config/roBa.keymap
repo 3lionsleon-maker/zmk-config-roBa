@@ -29,13 +29,33 @@
         compatible = "zmk,combos";
 
         eisuu {
-            bindings = <&kp LANGUAGE_2>;
+            bindings = <&kp ESC>;
             key-positions = <12 13>;
         };
 
         kana {
             bindings = <&kp LA(GRAVE)>;
             key-positions = <18 19>;
+        };
+
+        split_R {
+            bindings = <&kp LG(RIGHT_ARROW)>;
+            key-positions = <30 31>;
+        };
+
+        split_L {
+            bindings = <&kp LG(LEFT_ARROW)>;
+            key-positions = <24 25>;
+        };
+
+        to_shotcuts {
+            bindings = <&tog 3>;
+            key-positions = <13 18>;
+        };
+
+        to_layer0 {
+            bindings = <&tog 0>;
+            key-positions = <25 30>;
         };
     };
 
@@ -82,28 +102,28 @@
 
         symbol {
             bindings = <
-&kp LS(N1)     &kp LS(FSLH)  &kp LS(N6)     &kp LS(INT3)  &kp LS(EQUAL)  &trans  &kp LS(RBKT)  &kp LS(N2)    &kp LS(NUHS)  &kp LBKT
-&kp LS(SEMI)   &kp MINUS     &kp LS(SQT)    &kp FSLH      &kp LS(N5)     &trans  &trans        &trans        &kp LS(N8)    &kp LS(N7)  &kp LS(N9)    &kp LS(N3)
-&kp EQUAL      &kp LS(COMMA) &kp LS(MINUS)  &kp LS(DOT)   &kp LS(N4)     &trans  &trans        &trans        &kp RBKT      &kp LS(INT1) &kp NUHS      &kp INT1
-&trans         &trans        &trans          &trans        &trans          &trans  &trans        &trans        &trans
+&kp LS(N1)    &kp LS(FSLH)   &kp LS(N6)     &kp LS(INT3)  &kp LS(EQUAL)                      &trans  &kp LS(RBKT)  &kp LS(N2)    &kp LS(NUHS)  &kp LBKT
+&kp LS(SEMI)  &kp MINUS      &kp LS(SQT)    &kp FSLH      &kp LS(N5)     &trans      &trans  &trans  &kp LS(N8)    &kp LS(N7)    &kp LS(N9)    &kp LS(N3)
+&kp EQUAL     &kp LS(COMMA)  &kp LS(MINUS)  &kp LS(DOT)   &kp LS(N4)     &trans      &trans  &trans  &kp RBKT      &kp LS(INT1)  &kp NUHS      &kp INT1
+&trans        &trans         &trans         &trans        &trans         &trans      &trans  &trans                                            &trans
             >;
         };
 
         Shortcuts {
             bindings = <
-&trans         &kp E      &kp LC(S)      &kp LS(LC(C))  &kp LS(LC(M))                      &trans     &kp LS(ENTER)  &trans     &kp LS(P)  &trans
-&kp LS(LA(S))  &kp LC(E)  &kp LC(Z)      &kp LC(C)      &kp R          &trans      &trans  &kp L      &kp LC(V)      &kp LC(Y)  &kp P      &trans
-&trans         &kp LS(E)  &kp LS(LC(S))  &kp C          &kp LC(R)      &trans      &trans  &kp LS(P)  &kp P          &trans     &kp LC(P)  &trans
-&trans         &trans     &trans         &trans         &trans         &trans      &trans  &trans                                          &trans
+&trans         &kp LC(P)  &kp LC(E)  &kp LS(LC(C))  &kp LS(LC(M))                      &trans  &kp LS(ENTER)  &kp LC(Y)  &kp LS(P)      &trans
+&kp LS(LA(S))  &kp P      &kp E      &kp LC(C)      &kp R          &trans      &trans  &kp L   &kp LC(V)      &kp LC(Z)  &kp LC(S)      &trans
+&trans         &kp LS(P)  &kp LS(E)  &kp C          &kp LC(R)      &trans      &trans  &kp F   &kp LC(W)      &kp M      &kp LC(LS(S))  &trans
+&trans         &trans     &trans     &trans         &kp LCTRL      &trans      &trans  &trans                                           &trans
             >;
         };
 
         MOUSE {
             bindings = <
-&trans  &trans  &trans     &trans     &trans                      &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &kp LC(X)  &kp LC(C)  &trans  &trans      &trans  &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
-&trans  &trans  &trans     &kp LC(V)  &trans  &trans      &trans  &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans     &trans     &trans  &trans      &trans  &trans                                &trans
+&trans  &trans  &trans     &trans          &trans                      &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &kp LC(X)  &kp LC(C)       &trans  &trans      &trans  &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
+&trans  &trans  &kp LCTRL  &kp LC(V)       &trans  &trans      &trans  &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans     &kp LEFT_SHIFT  &trans  &trans      &trans  &trans                                &trans
             >;
         };
 
