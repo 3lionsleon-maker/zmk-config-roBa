@@ -111,10 +111,10 @@
 
         Shortcuts {
             bindings = <
-&trans         &kp LC(P)  &kp LC(E)  &kp LS(LC(C))  &kp LS(LC(M))                      &trans  &kp LS(ENTER)  &kp LC(Y)  &kp LS(P)      &trans
-&kp LS(LA(S))  &kp P      &kp E      &kp LC(C)      &kp R          &trans      &trans  &kp L   &kp LC(V)      &kp LC(Z)  &kp LC(S)      &trans
-&trans         &kp LS(P)  &kp LS(E)  &kp C          &kp LC(R)      &trans      &trans  &kp F   &kp LC(W)      &kp M      &kp LC(LS(S))  &trans
-&trans         &trans     &trans     &trans         &kp LCTRL      &trans      &trans  &trans                                           &trans
+&trans         &kp LC(P)  &kp LC(E)  &kp LS(LC(C))  &kp LS(LC(M))                      &kp LC(INSERT)  &kp LS(ENTER)  &kp LC(Y)  &kp LS(P)      &trans
+&kp LS(LA(S))  &kp P      &kp E      &kp LC(C)      &kp R          &trans      &trans  &kp L           &kp LC(V)      &kp LC(Z)  &kp LC(S)      &trans
+&trans         &kp LS(P)  &kp LS(E)  &kp C          &kp LC(R)      &trans      &trans  &kp F           &kp LC(W)      &kp M      &kp LC(LS(S))  &trans
+&trans         &trans     &trans     &trans         &kp LCTRL      &trans      &trans  &trans                                                   &trans
             >;
         };
 
