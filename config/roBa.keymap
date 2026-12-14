@@ -28,7 +28,7 @@
     combos {
         compatible = "zmk,combos";
 
-        eisuu {
+        esc {
             bindings = <&kp ESC>;
             key-positions = <12 13>;
         };
@@ -56,6 +56,11 @@
         to_layer0 {
             bindings = <&tog 0>;
             key-positions = <25 30>;
+        };
+
+        delete {
+            bindings = <&kp DEL>;
+            key-positions = <37 40>;
         };
     };
 
